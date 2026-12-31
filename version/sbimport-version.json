@@ -1,9 +1,0 @@
-{
-  "name": "TikTok.bot SB Import",
-  "latestVersion": "1.0.0-beta1",
-  "changelog": [
-    "Initial beta release",
-    "Added the new rexbordzUI support"
-  ],
-  "downloadUrl": "https://github.com/rexbordz/SBfinity/blob/main/sbfinity.sb"
-}

@@ -1,0 +1,6 @@
+payloads/
+config.json
+node_modules/
+tiktok-login-session*/
+TikTok.bot.exe
+.npm-cache/

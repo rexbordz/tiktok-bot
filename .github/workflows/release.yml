@@ -1,0 +1,67 @@
+name: Build and release TikTok.bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Three-part version, for example 1.2.3"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js for npm ci
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.5.0"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build executable
+        shell: pwsh
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          if ($env:VERSION -notmatch '^\d+\.\d+\.\d+$') {
+            throw "Version must have three numeric parts, for example 1.2.3"
+          }
+          bun run build "--windows-version=$($env:VERSION).0"
+
+      - name: Assemble release zip
+        shell: pwsh
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          $stage = "dist"
+          New-Item -ItemType Directory -Force -Path "$stage/rexbordz/tiktok-bot/assets" | Out-Null
+
+          Copy-Item "TikTok.bot.exe" "$stage/rexbordz/tiktok-bot/TikTok.bot.exe"
+          Copy-Item "assets/tiktok-bot-toast-icon.png" "$stage/rexbordz/tiktok-bot/assets/tiktok-bot-toast-icon.png"
+          Copy-Item "import.sb" "$stage/import.sb"
+          Copy-Item "tb-connection-indicator.streamDeckAction" "$stage/tb-connection-indicator.streamDeckAction"
+
+          Compress-Archive -Path "$stage/*" -DestinationPath "TikTok.bot-$env:VERSION.zip" -Force
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ inputs.version }}
+          name: TikTok.bot v${{ inputs.version }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: TikTok.bot-${{ inputs.version }}.zip

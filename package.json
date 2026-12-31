@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "bun build ./src/index.js --compile --minify --trim --outfile=./TikTok.bot.exe --windows-icon=./assets/TikTok.bot.ico --windows-title=\"TikTok.bot\" --windows-description=\"TikTokBot\""
+  },
+  "dependencies": {
+    "@streamerbot/client": "^2.0.2",
+    "tiktok-live-api-sdk": "^0.9.2",
+    "tiktok-live-connector": "^2.6.0"
+  }
+}
