@@ -7,6 +7,10 @@ on:
         description: "Three-part version, for example 1.2.3"
         required: true
         type: string
+      release_notes:
+        description: "Extra notes for this release (optional)"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -62,6 +66,7 @@ jobs:
         with:
           tag_name: v${{ inputs.version }}
           name: TikTok.bot v${{ inputs.version }}
+          body: ${{ inputs.release_notes }}
           generate_release_notes: true
           fail_on_unmatched_files: true
           files: TikTok.bot-${{ inputs.version }}.zip
