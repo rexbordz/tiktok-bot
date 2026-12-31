@@ -14,7 +14,7 @@ With TikTok.bot, you can:
 - Use TikTok event details, such as viewer identity and gift information, as arguments in your Streamer.bot actions.
 - Keep your setup in Streamer.bot, without a separate TikTok integration GUI.
 
-**Documentation:** [Installation](#installation) • [Configuration](#configuration) • [Triggers](docs/triggers.md) • [Actions](docs/sb-actions.md) • [WebSocket Samples](docs/websocket-samples.md)
+**Documentation:** [Installation](#installation) • [Configuration](#configuration) • [Triggers](docs/triggers.md) • [Actions](docs/sb-actions.md) • [WebSocket API](docs/websocket-api.md)
 
 ---
 
