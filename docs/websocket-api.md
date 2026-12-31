@@ -337,7 +337,7 @@ Each emote object in the `emotes` array contains the following properties:
 
 | Property           | Description |
 |--------------------|-------------|
-|placeinComment      |index position of the emote in the message |
+|placeInComment      |index position of the emote in the message |
 |emoteId             |Unique ID for the emote |
 |imageUrl            |URL of the emote image |
 
