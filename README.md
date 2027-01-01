@@ -126,3 +126,9 @@ Since TikTok.bot is just an extension, it won't show up in the `Connections` pan
 * Browse the full list of supported events and payloads in **[Triggers](docs/triggers.md)**
 * Find the explanation of all the Streamer.bot actions included in the import code in **[Actions](docs/sb-actions.md)**
 * Explore the **[WebSocket API](docs/websocket-api.md)**
+
+## Need Help?
+
+If you need help with anything, you can:
+ - [Create an issue](https://github.com/rexbordz/tiktok-bot/issues/new) or
+ - [Join my Discord server](https://discord.gg/cgufFBJKY7) and open a thread in [#support](https://discord.com/channels/1490596895125405857/1490601345533874287)
