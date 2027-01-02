@@ -100,7 +100,7 @@ After import, or the next time Streamer.bot lauches:
 
 ### Log in
 
-Go to `TikTok.bot ⬥ [1] Log in` action, Right click the `Log in` trigger, and click `Test trigger`. A browser should pop up redirecting you to TikTok log in page. Log in through any preferred means. The browser will auto-close after a successful log in.
+Go to `TikTok.bot ⬥ [1] Log in` action. Right click the `Log in` trigger, and click `Test trigger`. A browser should pop up redirecting you to the TikTok login page. Log in through any preferred means. The browser will auto-close after a successful login.
 
 > [!NOTE]
 > The log in action currently only supports three browsers and it looks for an installation of these browsers in order: `Chrome` > `Brave` > `Edge`. If you don't have any of these browsers installed on your device, it's recommended to install at least one of them just for this process (Sorry, Chromium browsers are the easiest ones to set up to achieve this).
@@ -130,5 +130,5 @@ Since TikTok.bot is just an extension, it won't show up in the `Connections` pan
 ## Need Help?
 
 If you need help with anything, you can:
- - [Create an issue](https://github.com/rexbordz/tiktok-bot/issues/new) or
  - [Join my Discord server](https://discord.gg/cgufFBJKY7) and open a thread in [#support](https://discord.com/channels/1490596895125405857/1490601345533874287)
+ - For reporting bugs, you can also [create an issue](https://github.com/rexbordz/tiktok-bot/issues/new)
