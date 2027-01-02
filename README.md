@@ -98,6 +98,9 @@ After import, or the next time Streamer.bot lauches:
 
    <img width="627" height="134" alt="image" src="https://github.com/user-attachments/assets/a717bc10-4f2a-4f00-9fe1-415f11627910" />
 
+> [!WARNING]
+> Some users report that nothing happens after triggering this action. If this happened to you, open the `Execute Code` sub-action inside the action, click `Find Refs > Compile > Save and Compile` and try again. Also make sure that your Windows notifications are on since it uses a toast notification.
+
 ### Log in
 
 Go to `TikTok.bot ⬥ [1] Log in` action. Right click the `Log in` trigger, and click `Test trigger`. A browser should pop up redirecting you to the TikTok login page. Log in through any preferred means. The browser will auto-close after a successful login.
